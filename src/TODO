@@ -1,0 +1,24 @@
+pour les classes on fait des tableaux (sauf classe à instance unique type : RTC)
+ - Tableau vide même si aucune instance (ne prend pas de plaçe en mémoire)
+ - on instancie nos classes dans le tableau
+ - ça permet de faire une boucle FOR pour executer tout les main() et tout les setup()
+ - et faire si on veux, on peut faire des énumérations pour donner des noms par exemple aux moteurs car ducoup c'est moteur[1], moteur[2] etc...
+
+
+ctrl Moteur en classe abstraite avec méthode virtuelle
+    1- remplacer attributs public en méthode accesseur/manipulateur
+
+
+PLC => classe pour décoder une chaine de caratère et faire un standard de com String
+
+ 
+Mettre des gestion d'erreurt préprocesseur dépendances
+    ex : Lctrl_Brushless si la dépendance servo n'est pas appliquéer au projet mettre une erreur de compilation >> Décommentez la ... dans le fichier de config
+
+
+bitBool séparrer le .cpp du .h
+
+Commenter proprement les classes : généere commentaire doxygen
+ - IEC Timer
+ - Trigger
+ - moteurs
